@@ -1,5 +1,1 @@
-[
-null,
-{"id":1,"atypeId":1,"description":"白のパーカーと黒のスカート。\n澪のお気に入り。","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":0,"name":"澪の普段着","note":"","params":[0,0,0,0,0,0,0,0],"price":300},
-{"id":2,"atypeId":1,"description":"純白のパンツ。\n変身するとパンツもリボンがついたものに変更される。","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":0,"name":"パンツ","note":"","params":[0,0,0,0,10,0,0,0],"price":300}
-]
+[null,{"id":1,"atypeId":1,"description":"하얀 후드티와 검은 치마.\n미오가 아끼는 옷.","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":0,"name":"미오의 평상복","note":"","params":[0,0,0,0,0,0,0,0],"price":300},{"id":2,"atypeId":1,"description":"새하얀 팬티.\n변신하면 팬티도 리본이 달린 것으로 바뀐다.","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":0,"name":"팬티","note":"","params":[0,0,0,0,10,0,0,0],"price":300}]

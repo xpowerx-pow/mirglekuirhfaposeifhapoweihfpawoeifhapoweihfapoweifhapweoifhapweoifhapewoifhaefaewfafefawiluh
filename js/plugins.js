@@ -11,5 +11,7 @@ var $plugins =
 {"name":"UTA_MessageSkip","status":true,"description":"特定キーを押す事でメッセージをスキップできるようにします。","parameters":{"Skip Key":"control","Show Trace":"false"}},
 {"name":"dsBattlerSelect","status":true,"description":"戦闘中のバトラー選択を変更するプラグイン ver1.00β","parameters":{"cursorEnable":"1"}},
 {"name":"scrollText","status":true,"description":"","parameters":{}},
-{"name":"RecollectionTitle","status":true,"description":"타이틀에 회상 방 메뉴 추가","parameters":{"Command Name":"회상 방","Map ID":"11","X":"12","Y":"5","Unlock Switches":"","Variables":""}}
+{"name":"RecollectionTitle","status":true,"description":"타이틀에 회상 방 메뉴 추가","parameters":{"Command Name":"회상 방","Map ID":"11","X":"12","Y":"5","Unlock Switches":"","Variables":"1:11"}},
+{"name":"KoreanFont","status":true,"description":"한국어 번역용 글꼴 설정","parameters":{"Font Face":"\"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Nanum Gothic\", Dotum, AppleGothic, sans-serif"}},
+{"name":"iOSAudioFix","status":true,"description":"iOS Safari 소리 재생 수정","parameters":{}}
 ];
